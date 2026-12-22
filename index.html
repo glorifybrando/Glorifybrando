@@ -681,57 +681,226 @@ q('#fn-copy').onclick=()=>{const t=q('#fn-url').value,ok=()=>{q('#fn-copy').text
 const router=q('#p-land header [data-go]');const nav=v=>{const go=()=>{const old=router.dataset.go;router.dataset.go=v;router.click();router.dataset.go=old;scrollTo(0,0)};document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches?document.startViewTransition(go):go()};
 const card=[...document.querySelectorAll('#p-widgets .wcard')].find(c=>/Fortnite stats/.test(c.textContent));
 {const pv=document.querySelector('#p-widgets .fnw .fn-bd');if(pv)pv.outerHTML=FN.badge('Diamond','II')}
-if(card){const b=card.querySelector('.wgo');b.disabled=false;b.removeAttribute('style');b.textContent='Open the editor';b.onclick=()=>nav('fortnite')}})();</script><script id="mrstill">(()=>{const old=document.getElementById('mrdemo');if(!old||!window.MR||!window.MR_DEMO)return;const n=document.createElement('div');n.className='mrw';n.id='mrdemo-still';MR_DEMO.heroes.forEach(h=>{h.wr=String(h.wr).replace('%','')});n.innerHTML=MR.html(MR_DEMO,0);old.replaceWith(n)})();</script>
+if(card){const b=card.querySelector('.wgo');b.disabled=false;b.removeAttribute('style');b.textContent='Open the editor';b.onclick=()=>nav('fortnite')}})();</script><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Space+Grotesk:wght@600;700&family=Poppins:wght@600;700&family=Rajdhani:wght@600;700&family=Orbitron:wght@600;700&family=Press+Start+2P&display=swap"><style id="kmcss">.kmw{--a:#e58ca0;--k:#2a1519;--t:#ffffff;--ao:#fff;--u:44px;--r:8px;--kf:color-mix(in srgb,var(--k) 80%,transparent);--ks:#ffffff38;--kt:var(--t);--bw:1px;display:inline-flex;align-items:center;gap:calc(var(--u)*.45);box-sizing:border-box;color:var(--kt);white-space:nowrap;line-height:1;transition:opacity .35s}
+.kmw.mfirst{flex-direction:row-reverse}.kmw.idle{opacity:0}
+.kmw .kb{position:relative;flex:none}.kmw .ms{position:relative;flex:none;width:calc(var(--u)*2.7)}.kmw .ms svg{display:block;width:100%;height:auto;overflow:visible}
+.kmw .kk{position:absolute;box-sizing:border-box;display:grid;place-items:center;font-weight:700;font-size:calc(var(--u)*.34);color:var(--kt);background:var(--kf);border:var(--bw) solid var(--ks);border-radius:var(--r);transition:transform .09s,background-color .12s,color .12s,border-color .12s,box-shadow .12s}
+.kmw .kk.sm{font-size:calc(var(--u)*.25)}
+.kmw .mp{fill:var(--kf);stroke:var(--ks);stroke-width:calc(var(--bw)*1.6);transition:fill .12s,stroke .12s,transform .09s;transform-box:fill-box;transform-origin:center}.kmw .mb{fill:var(--kf);stroke:var(--ks);stroke-width:calc(var(--bw)*1.6)}
+.kmw .ar{fill:var(--a);opacity:0;transition:opacity .12s}.kmw .ar.on{opacity:1}
+.kmw .kk.on{background:var(--a);color:var(--ao);border-color:var(--a)}.kmw .mp.on{fill:var(--a);stroke:var(--a)}
+.kmw .cps{position:absolute;left:0;right:0;top:62%;text-align:center;font-weight:800;font-size:calc(var(--u)*.42)}.kmw .cps small{display:block;font-size:calc(var(--u)*.22);font-weight:600;opacity:.7;margin-top:3px}
+/* what a press looks like */
+.kmw.an-press .kk.on{transform:translateY(calc(var(--u)*.06)) scale(.95)}
+.kmw.an-pop .kk.on{transform:scale(1.12);z-index:2}
+.kmw.an-glow .kk.on{box-shadow:0 0 calc(var(--u)*.4) var(--a),0 0 calc(var(--u)*.12) var(--a)}.kmw.an-glow .mp.on{filter:drop-shadow(0 0 7px var(--a))}
+.kmw.an-fade .kk,.kmw.an-fade .mp{transition-duration:.45s}.kmw.an-fade .kk.on,.kmw.an-fade .mp.on{transition-duration:.03s}
+/* styles */
+.kmw.st-card{padding:calc(var(--u)*.3);border-radius:calc(var(--r) + var(--u)*.2);background:color-mix(in srgb,var(--k) 34%,transparent);border:1px solid #ffffff59}
+.kmw.st-caps{--kf:var(--k);--ks:color-mix(in srgb,var(--k) 78%,#fff)}.kmw.st-caps .kk{box-shadow:0 calc(var(--u)*.1) 0 color-mix(in srgb,var(--k) 55%,#000);background-image:linear-gradient(#ffffff26,#ffffff00 60%)}.kmw.st-caps .kk.on{box-shadow:0 calc(var(--u)*.02) 0 color-mix(in srgb,var(--a) 60%,#000);transform:translateY(calc(var(--u)*.08))}
+.kmw.st-outline{--kf:transparent;--ks:var(--t);--bw:2px}
+.kmw.st-minimal{--kf:#00000059;--ks:transparent;--bw:0px}
+.kmw.st-neon{--kf:#07060aCC;--ks:var(--a);--kt:var(--a);--bw:2px}.kmw.st-neon .kk{box-shadow:0 0 calc(var(--u)*.16) color-mix(in srgb,var(--a) 65%,transparent),inset 0 0 calc(var(--u)*.12) color-mix(in srgb,var(--a) 40%,transparent)}.kmw.st-neon svg{filter:drop-shadow(0 0 5px var(--a))}
+.kmw.st-white{--kf:#ffffff;--ks:#00000024;--kt:#17171b}.kmw.st-white .kk{box-shadow:0 2px 6px #0004}.kmw.st-white svg{filter:drop-shadow(0 2px 4px #0005)}
+.kmw.st-hud{--kf:#0b0d10B3;--ks:#ffffff26}.kmw.st-hud .kk{border-radius:0;border-bottom:2px solid var(--a);text-transform:uppercase;letter-spacing:.04em}
+.kmw.st-sticker{--kf:var(--k);--ks:#ffffff;--bw:3px}.kmw.st-sticker .kk{box-shadow:0 calc(var(--u)*.07) 0 #0006;font-weight:800}.kmw.st-sticker .kk.on,.kmw.st-sticker .mp.on{border-color:#fff;stroke:#fff}
+
+#p-input{max-width:1180px;margin:0 auto;padding:40px 16px 40px;box-sizing:border-box;font-family:Inter,sans-serif;color:#f2f0f1}
+#p-input .mrhead h2{font:700 34px/1.1 'Space Grotesk',Inter,sans-serif;letter-spacing:-.02em;margin:0 0 10px}
+#p-input .mrhead p{margin:0 0 32px;color:#9a979b;font-size:15px;max-width:64ch;line-height:1.55}
+#p-input .mrcols{display:grid;grid-template-columns:minmax(0,520px) minmax(0,570px);gap:32px;justify-content:center;align-items:start}
+@media(max-width:999px){#p-input .mrcols{grid-template-columns:minmax(0,1fr)}}
+#p-input label.f{display:block;font-size:13px;font-weight:600;color:#dedbdd;margin:16px 0 8px}
+#p-input input:not([type=checkbox]):not([type=color]):not([type=range]),#p-input select{width:100%;box-sizing:border-box;height:40px;padding:0 12px;font:14px Inter,sans-serif;color:#eee;background:#131316;border:1px solid #ffffff14;border-radius:10px}
+#p-input input:focus,#p-input select:focus{outline:0;border-color:#ffb7c599}
+#p-input .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#p-input .tg{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:40px;padding:0 14px;border-radius:10px;border:1px solid #ffffff1f;background:#131316;color:#eee;font:600 14px Inter,sans-serif;text-decoration:none;cursor:pointer;box-sizing:border-box}
+#p-input .tg:hover{border-color:#ffffff40}
+#p-input .tg.pri{background:#ffb7c5;border-color:#ffb7c5;color:#2b0f18}
+#p-input .mrh{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,.8fr)) 40px;gap:8px;align-items:end;margin-bottom:10px}
+#p-input .mrh span{display:block;font-size:11.5px;color:#9a979b;margin-bottom:6px}
+#p-input .mrh .x{width:40px;height:40px;padding:0;border-radius:10px;border:1px solid #ffffff14;background:#131316;color:#9a979b;font-size:18px;cursor:pointer}
+#p-input .mrh .x:hover{color:#fff;border-color:#ffffff40}
+#p-input .chk{display:flex;gap:10px;flex-wrap:wrap}#p-input .chk label{display:inline-flex;align-items:center;gap:8px;padding:9px 12px;border:1px solid #ffffff14;border-radius:10px;background:#131316;font-size:13.5px;cursor:pointer}
+#p-input .chk input{accent-color:#ffb7c5}
+#p-input input[type=color]{-webkit-appearance:none;appearance:none;width:100%;height:40px;padding:5px;border:1px solid #ffffff14;border-radius:10px;background:#131316;cursor:pointer}
+#p-input input[type=color]::-webkit-color-swatch-wrapper{padding:0}#p-input input[type=color]::-webkit-color-swatch{border:0;border-radius:6px}
+#p-input input[type=range]{width:100%;accent-color:#ffb7c5}
+#p-input .mrstage{position:relative;aspect-ratio:16/9;border-radius:14px 14px 0 0;overflow:hidden;display:grid;place-items:center;background:radial-gradient(55% 60% at 72% 18%,#7a6447 0,transparent 70%),radial-gradient(70% 80% at 10% 100%,#1f3a46 0,transparent 70%),linear-gradient(165deg,#3c352e,#1b282f 60%,#11171b)}
+#p-input .mrstage.tr{background:repeating-conic-gradient(#2a2a2e 0 25%,#1c1c20 0 50%) 0 0/24px 24px}#p-input .mrstage.gs{background:#00b140}
+#p-input .mrpv{border:1px solid #ffffff14;border-radius:14px;background:#0a0a0c;margin-bottom:24px}
+#p-input .mrpv .hd{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid #ffffff10}
+#p-input .mrpv .hd b{font:600 17px 'Space Grotesk',Inter,sans-serif}
+#p-input .seg{display:flex;gap:4px;background:#131316;border-radius:10px;padding:3px}#p-input .seg button{border:0;background:none;color:#bbb;font:600 12.5px Inter,sans-serif;padding:6px 10px;border-radius:7px;cursor:pointer}#p-input .seg button[aria-pressed=true]{background:#ffb7c5;color:#2b0f18}
+#p-input .mrpv .cap{padding:12px 18px;color:#9a979b;font-size:13px}
+#p-input .acct[hidden],#p-input .ldmsg:empty{display:none}
+@media(min-width:1000px){#p-input .mrcols{align-items:stretch}#p-input .mrside{position:relative}#p-input .mrside .mrpv{position:sticky;top:12px}}
+#p-input #km-fit{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);transform-origin:center}#p-input .seg button{white-space:nowrap}
+@media(max-width:999px){#p-input .mrside{order:-1;position:sticky;top:0;z-index:20;margin:0 -16px 8px;padding:8px 16px;background:#000}#p-input .mrpv{margin:0}#p-input .mrstage{aspect-ratio:auto;height:150px}#p-input .mrpv .cap{display:none}#p-input .mrpv .hd{padding:10px 12px;gap:8px}#p-input .mrpv .hd b{font-size:15px}#p-input .seg button{font-size:11.5px;padding:5px 7px}}
+#p-input .lk{display:flex;gap:8px}#p-input .lk input{flex:1;min-width:0}
+#p-input .live{margin:16px 0 4px;padding:14px;border:1px solid #ffffff14;border-radius:12px;background:#0f0f12}#p-input .sw2{display:flex;gap:10px;align-items:flex-start;cursor:pointer}#p-input .sw2 input{margin-top:3px;accent-color:#ffb7c5;width:16px;height:16px}#p-input .sw2 b{display:block;font-size:14px}#p-input .sw2 small{display:block;color:#9a979b;font-size:12.5px;margin-top:2px}#p-input .status{margin:8px 0 0;font-size:12.5px;color:#9a979b;min-height:1em}#p-input .status.ok{color:#8fdc9a}#p-input .status.bad{color:#ff9b9b}#p-input.islive .mrh input{opacity:.55}
+#p-input .ld{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:44px;margin-top:12px;border-radius:10px;border:0;background:#ffb7c5;color:#2b0f18;font:700 14.5px Inter,sans-serif;cursor:pointer}#p-input .ld:hover{background:#ffc8d3}#p-input .ld[disabled]{opacity:.7;cursor:default}
+#p-input .ld.ok{background:#173a24;color:#5fd38a;border:1px solid #2a6b40}#p-input .ldmsg{margin:8px 0 0;font-size:12.5px;color:#ff9b9b;min-height:0}#p-input .ldmsg:empty{display:none}
+#p-input .acct{display:flex;align-items:center;gap:12px;margin-top:12px;padding:12px 14px;border:1px solid #ffffff1a;border-radius:12px;background:#0f0f12}#p-input .acct .bd{width:46px;height:46px;flex:none}#p-input .acct b{display:block;font-size:15px}#p-input .acct span{font-size:13px;color:#9a979b}#p-input .acct span em{font-style:normal;color:#c9a2ff;font-weight:600}#p-input .acct .ck{margin-left:auto;color:#5fd38a}
+#p-input .note{font-size:12.5px;color:#7d7a7e;margin-top:14px;line-height:1.5}
+@media(max-width:560px){#p-input .mrh{grid-template-columns:1fr 1fr 1fr 40px}#p-input .mrh .hsel{grid-column:1/-1}}
+
+#p-input .stg{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}#p-input .stg button{padding:0;border:1px solid #ffffff14;border-radius:10px;background:#131316;color:#ddd;font:600 12px Inter,sans-serif;cursor:pointer;overflow:hidden}#p-input .stg button[aria-pressed=true]{border-color:#ffb7c5;box-shadow:0 0 0 1px #ffb7c5}#p-input .stg .tv{display:grid;place-items:center;height:62px;background:linear-gradient(160deg,#4a4038,#263c47 60%,#1c2226);overflow:hidden}#p-input .stg .tv .kmw{zoom:.42;pointer-events:none}#p-input .stg .nm{display:block;padding:8px 2px}
+#p-input details{margin-top:14px;border:1px solid #ffffff14;border-radius:10px;background:#0f0f12}#p-input summary{padding:11px 14px;font-size:13.5px;font-weight:600;cursor:pointer}#p-input .pick{padding:4px 12px 14px;overflow-x:auto}#p-input .pick .in{position:relative;height:150px;min-width:430px}
+#p-input .pick button{position:absolute;height:22px;padding:0;border:1px solid #ffffff1f;border-radius:5px;background:#17171b;color:#8d8a8e;font:600 9px Inter,sans-serif;cursor:pointer;overflow:hidden}#p-input .pick button[aria-pressed=true]{background:#ffb7c5;border-color:#ffb7c5;color:#2b0f18}
+#p-input ol.su{margin:0;padding:0 0 0 20px;font-size:14px;line-height:1.6;color:#cfccce}#p-input ol.su li{margin-bottom:10px}#p-input ol.su a{color:#ffb7c5}#p-input ol.su b{color:#fff}
+#p-input .warn{margin-top:14px;padding:12px 14px;border-radius:10px;border:1px solid #f5c06b55;background:#f5c06b12;color:#f0d7a6;font-size:13px;line-height:1.5}
+#p-input .row3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}#p-input #km-fit{pointer-events:auto}#p-input .mrstage{user-select:none;cursor:crosshair}
+@media(max-width:560px){#p-input .stg{grid-template-columns:repeat(2,1fr)}#p-input .row2{grid-template-columns:1fr 1fr}}</style><script>window.KM=(()=>{
+/* [browser code, label, Windows key code, width] : rows of a standard US board */
+const R=[
+[['Escape','Esc',27],[1],['F1','F1',112],['F2','F2',113],['F3','F3',114],['F4','F4',115],[.5],['F5','F5',116],['F6','F6',117],['F7','F7',118],['F8','F8',119],[.5],['F9','F9',120],['F10','F10',121],['F11','F11',122],['F12','F12',123]],
+[['Backquote','`',192],['Digit1','1',49],['Digit2','2',50],['Digit3','3',51],['Digit4','4',52],['Digit5','5',53],['Digit6','6',54],['Digit7','7',55],['Digit8','8',56],['Digit9','9',57],['Digit0','0',48],['Minus','-',189],['Equal','=',187],['Backspace','Back',8,2],[.25],['Insert','Ins',45],['Home','Home',36],['PageUp','PgUp',33]],
+[['Tab','Tab',9,1.5],['KeyQ','Q',81],['KeyW','W',87],['KeyE','E',69],['KeyR','R',82],['KeyT','T',84],['KeyY','Y',89],['KeyU','U',85],['KeyI','I',73],['KeyO','O',79],['KeyP','P',80],['BracketLeft','[',219],['BracketRight',']',221],['Backslash','\\',220,1.5],[.25],['Delete','Del',46],['End','End',35],['PageDown','PgDn',34]],
+[['CapsLock','Caps',20,1.75],['KeyA','A',65],['KeyS','S',83],['KeyD','D',68],['KeyF','F',70],['KeyG','G',71],['KeyH','H',72],['KeyJ','J',74],['KeyK','K',75],['KeyL','L',76],['Semicolon',';',186],['Quote',"'",222],['Enter','Enter',13,2.25]],
+[['ShiftLeft','Shift',160,2.25],['KeyZ','Z',90],['KeyX','X',88],['KeyC','C',67],['KeyV','V',86],['KeyB','B',66],['KeyN','N',78],['KeyM','M',77],['Comma',',',188],['Period','.',190],['Slash','/',191],['ShiftRight','Shift',161,2.75],[1.25],['ArrowUp','↑',38]],
+[['ControlLeft','Ctrl',162,1.25],['MetaLeft','Win',91,1.25],['AltLeft','Alt',164,1.25],['Space','Space',32,6.25],['AltRight','Alt',165,1.25],['MetaRight','Win',92,1.25],['ContextMenu','Menu',93,1.25],['ControlRight','Ctrl',163,1.25],[.25],['ArrowLeft','←',37],['ArrowDown','↓',40],['ArrowRight','→',39]]];
+const KEYS=[];R.forEach((row,y)=>{let x=0;row.forEach(k=>{if(typeof k[0]==='number'){x+=k[0];return}const w=k[3]||1;KEYS.push({c:k[0],l:k[1],vk:k[2],x,y,w});x+=w})});
+const IDX={},VK={16:'ShiftLeft',17:'ControlLeft',18:'AltLeft'};KEYS.forEach((k,i)=>{IDX[k.c]=i;VK[k.vk]=k.c});
+/* The plugin numbers keys differently by version and system. Two sources that agree decide. */
+const K1={"1":"Escape","41":"Backquote","12":"Minus","13":"Equal","14":"Backspace","15":"Tab","26":"BracketLeft","27":"BracketRight","43":"Backslash","58":"CapsLock","39":"Semicolon","40":"Quote","28":"Enter","51":"Comma","52":"Period","53":"Slash","57":"Space","42":"ShiftLeft","54":"ShiftRight","29":"ControlLeft","3613":"ControlRight","56":"AltLeft","3640":"AltRight","3675":"MetaLeft","3676":"MetaRight","3677":"ContextMenu","57416":"ArrowUp","57424":"ArrowDown","57419":"ArrowLeft","57421":"ArrowRight","3666":"Insert","3667":"Delete","3655":"Home","3663":"End","3657":"PageUp","3665":"PageDown","59":"F1","60":"F2","61":"F3","62":"F4","63":"F5","64":"F6","65":"F7","66":"F8","67":"F9","68":"F10","87":"F11","88":"F12","11":"Digit0","2":"Digit1","3":"Digit2","4":"Digit3","5":"Digit4","6":"Digit5","7":"Digit6","8":"Digit7","9":"Digit8","10":"Digit9","30":"KeyA","48":"KeyB","46":"KeyC","32":"KeyD","18":"KeyE","33":"KeyF","34":"KeyG","35":"KeyH","23":"KeyI","36":"KeyJ","37":"KeyK","38":"KeyL","50":"KeyM","49":"KeyN","24":"KeyO","25":"KeyP","16":"KeyQ","19":"KeyR","31":"KeyS","20":"KeyT","22":"KeyU","47":"KeyV","17":"KeyW","45":"KeyX","21":"KeyY","44":"KeyZ"},K2={"1":"Escape","32":"Backquote","43":"Minus","44":"Equal","45":"Backspace","46":"Tab","74":"BracketLeft","75":"BracketRight","76":"Backslash","47":"CapsLock","77":"Semicolon","78":"Quote","79":"Enter","80":"Comma","81":"Period","82":"Slash","83":"Space","144":"ShiftLeft","145":"ShiftRight","146":"ControlLeft","147":"ControlRight","148":"AltLeft","149":"AltRight","150":"MetaLeft","151":"MetaRight","152":"ContextMenu","107":"ArrowUp","110":"ArrowDown","108":"ArrowLeft","109":"ArrowRight","101":"Insert","102":"Delete","103":"Home","104":"End","105":"PageUp","106":"PageDown","2":"F1","3":"F2","4":"F3","5":"F4","6":"F5","7":"F6","8":"F7","9":"F8","10":"F9","11":"F10","12":"F11","13":"F12","42":"Digit0","33":"Digit1","34":"Digit2","35":"Digit3","36":"Digit4","37":"Digit5","38":"Digit6","39":"Digit7","40":"Digit8","41":"Digit9","48":"KeyA","49":"KeyB","50":"KeyC","51":"KeyD","52":"KeyE","53":"KeyF","54":"KeyG","55":"KeyH","56":"KeyI","57":"KeyJ","58":"KeyK","59":"KeyL","60":"KeyM","61":"KeyN","62":"KeyO","63":"KeyP","64":"KeyQ","65":"KeyR","66":"KeyS","67":"KeyT","68":"KeyU","69":"KeyV","70":"KeyW","71":"KeyX","72":"KeyY","73":"KeyZ"},XK={"65307":"Escape","65288":"Backspace","65289":"Tab","65293":"Enter","65509":"CapsLock","65505":"ShiftLeft","65506":"ShiftRight","65507":"ControlLeft","65508":"ControlRight","65513":"AltLeft","65514":"AltRight","65515":"MetaLeft","65516":"MetaRight","65383":"ContextMenu","65361":"ArrowLeft","65362":"ArrowUp","65363":"ArrowRight","65364":"ArrowDown","65379":"Insert","65535":"Delete","65360":"Home","65367":"End","65365":"PageUp","65366":"PageDown","32":"Space","65470":"F1","65471":"F2","65472":"F3","65473":"F4","65474":"F5","65475":"F6","65476":"F7","65477":"F8","65478":"F9","65479":"F10","65480":"F11","65481":"F12","65":"KeyA","97":"KeyA","66":"KeyB","98":"KeyB","67":"KeyC","99":"KeyC","68":"KeyD","100":"KeyD","69":"KeyE","101":"KeyE","70":"KeyF","102":"KeyF","71":"KeyG","103":"KeyG","72":"KeyH","104":"KeyH","73":"KeyI","105":"KeyI","74":"KeyJ","106":"KeyJ","75":"KeyK","107":"KeyK","76":"KeyL","108":"KeyL","77":"KeyM","109":"KeyM","78":"KeyN","110":"KeyN","79":"KeyO","111":"KeyO","80":"KeyP","112":"KeyP","81":"KeyQ","113":"KeyQ","82":"KeyR","114":"KeyR","83":"KeyS","115":"KeyS","84":"KeyT","116":"KeyT","85":"KeyU","117":"KeyU","86":"KeyV","118":"KeyV","87":"KeyW","119":"KeyW","88":"KeyX","120":"KeyX","89":"KeyY","121":"KeyY","90":"KeyZ","122":"KeyZ","49":"Digit1","33":"Digit1","50":"Digit2","64":"Digit2","51":"Digit3","35":"Digit3","52":"Digit4","36":"Digit4","53":"Digit5","37":"Digit5","54":"Digit6","94":"Digit6","55":"Digit7","38":"Digit7","56":"Digit8","42":"Digit8","57":"Digit9","40":"Digit9","48":"Digit0","41":"Digit0","96":"Backquote","126":"Backquote","45":"Minus","95":"Minus","61":"Equal","43":"Equal","91":"BracketLeft","123":"BracketLeft","93":"BracketRight","125":"BracketRight","92":"Backslash","124":"Backslash","59":"Semicolon","58":"Semicolon","39":"Quote","34":"Quote","44":"Comma","60":"Comma","46":"Period","62":"Period","47":"Slash","63":"Slash"};
+const keyOf=j=>{const v=[VK[j.rawcode],K1[j.keycode],K2[j.keycode],XK[j.rawcode]];for(const c of v)if(c&&v.filter(x=>x===c).length>1)return c;return v[0]||v[1]||v[2]};
+const S=s=>s.split(' '),L=s=>S(s).map(c=>'Key'+c),D=n=>Array.from({length:n},(_,i)=>'Digit'+(i+1));
+const PRE={wasd:[...L('Q W E R A S D F'),...S('Tab ShiftLeft ControlLeft Space')],
+ fps:[...D(5),...L('Q W E R T A S D F G Z X C V'),...S('Escape Tab CapsLock ShiftLeft ControlLeft AltLeft Space')],
+ arrows:S('ArrowUp ArrowLeft ArrowDown ArrowRight'),
+ moba:[...D(6),...L('Q W E R D F B'),...S('Tab ShiftLeft ControlLeft AltLeft Space')],
+ sixty:KEYS.filter(k=>k.y>0&&k.x<15).map(k=>k.c),full:KEYS.map(k=>k.c)};
+const DEF={keys:PRE.wasd.slice(),pre:'wasd',show:'both',side:'right',style:'card',an:'press',font:'Inter',a:'#e58ca0',k:'#2a1519',t:'#ffffff',r:8,g:6,s:1,cps:false,idle:0,flip:false,port:16899};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const hex=(v,d)=>/^#[0-9a-f]{6}$/i.test(v)?v:d,num=(v,lo,hi,d)=>{v=parseFloat(v);return Number.isFinite(v)?Math.min(hi,Math.max(lo,v)):d};
+const onText=h=>{const n=parseInt(h.slice(1),16),l=.299*(n>>16)+.587*(n>>8&255)+.114*(n&255);return l>150?'#17171b':'#ffffff'};
+function board(d,U){const ks=d.keys.map(c=>KEYS[IDX[c]]).filter(Boolean);if(!ks.length)return'';
+ const rest=ks.filter(k=>k.c!=='Space'),edge=Math.max(...(rest.length?rest:ks).map(k=>k.x+k.w));
+ const box=ks.map(k=>{if(k.c!=='Space'||!rest.length)return k;const row=rest.filter(r=>r.y===k.y),lf=row.filter(r=>r.x<k.x),rt=row.filter(r=>r.x>k.x&&r.x<15);
+  const full=lf.length>2||rt.length;const x=full?k.x:lf.length?Math.max(...lf.map(r=>r.x+r.w)):Math.min(k.x,Math.min(...rest.map(r=>r.x)));return{...k,x,w:rt.length?k.w:Math.max(2,Math.min(k.x+k.w,edge)-x)}});
+ /* leave out empty rows so any choice of keys stays tidy */
+ const rows=[...new Set(box.map(k=>k.y))].sort((a,b)=>a-b),x0=Math.min(...box.map(k=>k.x)),x1=Math.max(...box.map(k=>k.x+k.w)),g=d.g;
+ return'<div class="kb" style="width:'+((x1-x0)*U-g)+'px;height:'+(rows.length*U-g)+'px">'+box.map(k=>'<div class="kk'+(k.l.length>1?' sm':'')+'" data-c="'+k.c+'" style="left:'+(k.x-x0)*U+'px;top:'+rows.indexOf(k.y)*U+'px;width:'+(k.w*U-g)+'px;height:'+(U-g)+'px">'+esc(k.l)+'</div>').join('')+'</div>'}
+function mouse(d){return'<div class="ms"><svg viewBox="-6 0 112 150"><rect class="mp" data-c="M5" x="-3" y="58" width="9" height="19" rx="4"/><rect class="mp" data-c="M4" x="-3" y="81" width="9" height="19" rx="4"/><path class="mb" d="M8 62H92V98C92 126 74 146 50 146S8 126 8 98Z"/><path class="mp" data-c="M1" d="M47 4C22 5 8 22 8 48V58H47Z"/><path class="mp" data-c="M2" d="M53 4C78 5 92 22 92 48V58H53Z"/><rect class="mp" data-c="M3" x="42" y="20" width="16" height="28" rx="8"/><path class="ar" data-c="WU" d="M50 1l9 12H41z"/><path class="ar" data-c="WD" d="M50 67l9-12H41z"/></svg>'+(d.cps?'<div class="cps"><span>0</span><small>CPS</small></div>':'')+'</div>'}
+function draw(el,d){const st=/^(card|caps|outline|minimal|neon|white|hud|sticker)$/.test(d.style)?d.style:'card',an=/^(press|pop|glow|fade|none)$/.test(d.an)?d.an:'press';
+ el.className='kmw st-'+st+' an-'+an+(d.side==='left'?' mfirst':'');const y=el.style;y.setProperty('--a',d.a);y.setProperty('--ao',onText(d.a));y.setProperty('--k',d.k);y.setProperty('--t',d.t);y.setProperty('--r',d.r+'px');y.fontFamily="'"+String(d.font).replace(/[^\w ]/g,'')+"',Inter,sans-serif";
+ el.innerHTML=(d.show!=='mouse'?board(d,44):'')+(d.show!=='keys'?mouse(d):'')}
+/* live(): lights keys up. A tap always shows for at least 80 ms. */
+function live(el,getD){const down={},timers={};let clicks=[],last=Date.now(),wheelT;
+ const mark=(c,on)=>el.querySelectorAll('[data-c="'+c+'"]').forEach(e=>e.classList.toggle('on',on));
+ const wake=()=>{last=Date.now();el.classList.remove('idle')};
+ const set=(c,on)=>{if(!c)return;if(on){if(down[c])return;clearTimeout(timers[c]);down[c]=Date.now();mark(c,true);wake();if(c==='M1'||c==='M2')clicks.push(Date.now())}
+  else if(down[c]){const left=80-(Date.now()-down[c]);delete down[c];timers[c]=setTimeout(()=>{if(!down[c])mark(c,false)},Math.max(0,left));wake()}};
+ const wheel=up=>{const c=up?'WU':'WD';mark('WU',false);mark('WD',false);mark(c,true);wake();clearTimeout(wheelT);wheelT=setTimeout(()=>mark(c,false),160)};
+ const clear=()=>{api.o={};Object.keys(down).forEach(c=>set(c,false))};
+ setInterval(()=>{const d=getD(),n=Date.now();clicks=clicks.filter(t=>n-t<1000);const e=el.querySelector('.cps span');if(e)e.textContent=clicks.length;if(+d.idle>0&&!Object.keys(down).length&&n-last>d.idle*1000)el.classList.add('idle');else if(!+d.idle)el.classList.remove('idle')},150);
+ const api={set,wheel,clear,redraw(){Object.keys(down).forEach(c=>mark(c,true))}};return api}
+/* One message from the Input Overlay plugin. The plugin sends each few-millisecond batch newest first, so a quick tap can arrive release-then-press; sort that out per button. */
+function press(l,c,on,time){if(!c)return;const o=(l.o=l.o||{}),p=o[c]||(o[c]={}),now=Date.now(),T=typeof time==='number'?time:null;
+ const late=T!==null&&p.t!=null&&T<p.t&&p.t-T<1000;
+ if(on){const tap=!p.d&&p.lone&&(T!==null&&p.t!=null?T<=p.t&&p.t-T<1000:now-p.lone<12);p.lone=0;if(tap){l.set(c,true);l.set(c,false);return}if(late)return;p.d=1;if(T!==null)p.t=T;l.set(c,true)}
+ else{if(late)return;if(!p.d)p.lone=now;p.d=0;if(T!==null)p.t=T;l.set(c,false)}}
+function feed(l,j,d){const t=j&&j.event_type;if(t==='key_pressed'||t==='key_released')press(l,keyOf(j),t==='key_pressed',j.time);
+ else if(t==='mouse_pressed'||t==='mouse_released')press(l,j.button>=1&&j.button<=5?'M'+j.button:'',t==='mouse_pressed',j.time);
+ /* 5.0 versions send an "amount" and count up as negative; newer ones count up as positive */
+ else if(t==='mouse_wheel'&&j.rotation&&j.direction!==4)l.wheel((('amount'in j)?j.rotation<0:j.rotation>0)!==!!d.flip)}
+function enc(d){const p=new URLSearchParams();p.set('k',d.pre&&PRE[d.pre]?d.pre:'-'+d.keys.map(c=>IDX[c].toString(36).padStart(2,'0')).join(''));['show','side','style','an','font','a','t','r','g','s','port'].forEach(f=>p.set(f,d[f]));p.set('kc',d.k);if(d.cps)p.set('cps',1);if(+d.idle)p.set('idle',d.idle);if(d.flip)p.set('flip',1);return p.toString()}
+function dec(q){const p=new URLSearchParams(q),d={...DEF},k=p.get('k')||'wasd';if(k[0]==='-'){d.pre='';d.keys=(k.slice(1).match(/../g)||[]).map(x=>KEYS[parseInt(x,36)]).filter(Boolean).map(x=>x.c)}else{d.pre=PRE[k]?k:'wasd';d.keys=PRE[d.pre].slice()}
+ ['show','side','style','an','font'].forEach(f=>{if(p.get(f))d[f]=p.get(f)});d.a=hex(p.get('a'),DEF.a);d.k=hex(p.get('kc'),DEF.k);d.t=hex(p.get('t'),DEF.t);d.r=num(p.get('r'),0,22,8);d.g=num(p.get('g'),0,14,6);d.s=num(p.get('s'),.5,2.5,1);d.port=num(p.get('port'),1,65535,16899);d.idle=num(p.get('idle'),0,600,0);d.cps=p.has('cps');d.flip=p.has('flip');return d}
+return{KEYS,PRE,DEF,VK,keyOf,draw,live,feed,enc,dec}})();
+
+(()=>{const q=s=>document.querySelector(s),after=q('#p-fortnite')||q('#p-widgets');
+const pg=document.createElement('section');pg.className='page';pg.id='p-input';pg.hidden=true;pg.innerHTML="<div class=\"mrhead\"><h2>Keyboard and mouse</h2><p>Lights up the keys and mouse buttons you press, live on stream. Works in OBS on Windows with a free plugin.</p></div>\n<div class=\"mrcols\"><div class=\"mrmain\">\n<section class=\"pn\"><div class=\"pt\"><i>1</i>Keys and mouse</div><p class=\"ph\">Pick a layout, then add or remove any key.</p>\n<div class=\"row2\"><div><label class=\"f\" for=\"km-pre\">Layout</label><select id=\"km-pre\"><option value=\"wasd\">WASD</option><option value=\"fps\">FPS</option><option value=\"moba\">MOBA</option><option value=\"arrows\">Arrow keys</option><option value=\"sixty\">60% keyboard</option><option value=\"full\">Full keyboard</option><option value=\"\">Custom</option></select></div><div><label class=\"f\" for=\"km-show\">Show</label><select id=\"km-show\"><option value=\"both\">Keyboard and mouse</option><option value=\"keys\">Keyboard only</option><option value=\"mouse\">Mouse only</option></select></div></div>\n<details><summary>Choose individual keys</summary><div class=\"pick\"><div class=\"in\" id=\"km-pick\"></div></div></details>\n<div class=\"row2\"><div><label class=\"f\" for=\"km-side\">Mouse side</label><select id=\"km-side\"><option value=\"right\">Right</option><option value=\"left\">Left</option></select></div><div><label class=\"f\" for=\"km-idle\">Hide when idle</label><select id=\"km-idle\"><option value=\"0\">Never</option><option value=\"3\">After 3 seconds</option><option value=\"10\">After 10 seconds</option><option value=\"30\">After 30 seconds</option></select></div></div>\n<label class=\"f\">Extras</label><div class=\"chk\"><label><input type=\"checkbox\" id=\"km-cps\">Clicks per second</label><label><input type=\"checkbox\" id=\"km-flip\">Reverse scroll arrows</label></div></section>\n<section class=\"pn\"><div class=\"pt\"><i>2</i>Style</div><p class=\"ph\">The look of the keys and what a press does.</p><div class=\"stg\" id=\"km-styles\"></div>\n<div class=\"row2\"><div><label class=\"f\" for=\"km-an\">When pressed</label><select id=\"km-an\"><option value=\"press\">Press down</option><option value=\"pop\">Pop</option><option value=\"glow\">Glow</option><option value=\"fade\">Fade out</option><option value=\"none\">Color only</option></select></div><div><label class=\"f\" for=\"km-font\">Font</label><select id=\"km-font\"><option value=\"Inter\">Inter</option><option value=\"Space Grotesk\">Space Grotesk</option><option value=\"Poppins\">Poppins</option><option value=\"Rajdhani\">Rajdhani</option><option value=\"Orbitron\">Orbitron</option><option value=\"Press Start 2P\">Press Start 2P</option></select></div></div></section>\n<section class=\"pn\"><div class=\"pt\"><i>3</i>Colors and size</div><p class=\"ph\">Some styles set their own key or text color.</p>\n<div class=\"row3\"><div><label class=\"f\" for=\"km-a\">Pressed</label><input type=\"color\" id=\"km-a\"></div><div><label class=\"f\" for=\"km-k\">Keys</label><input type=\"color\" id=\"km-k\"></div><div><label class=\"f\" for=\"km-t\">Text</label><input type=\"color\" id=\"km-t\"></div></div>\n<div class=\"row2\"><div><label class=\"f\" for=\"km-r\">Corner roundness</label><input type=\"range\" id=\"km-r\" min=\"0\" max=\"22\" step=\"1\"></div><div><label class=\"f\" for=\"km-g\">Key spacing</label><input type=\"range\" id=\"km-g\" min=\"0\" max=\"14\" step=\"1\"></div></div><div><label class=\"f\" for=\"km-s\">Overlay size</label><input type=\"range\" id=\"km-s\" min=\"0.5\" max=\"2.5\" step=\"0.05\"></div></section>\n<section class=\"pn\"><div class=\"pt\"><i>4</i>Add it to your stream</div><p class=\"ph\">Browsers can't see your keys while you're in a game, so a free OBS plugin sends them to this overlay.</p>\n<ol class=\"su\"><li>Install the free <a href=\"https://obsproject.com/forum/resources/input-overlay.552/\" target=\"_blank\" rel=\"noopener\">Input Overlay plugin</a> and restart OBS.</li><li>In OBS, open <b>Tools</b>, then <b>input-overlay settings</b>. Turn on <b>Forward and receive events through websocket server</b>. Set the address to <b>127.0.0.1</b> and the port to <b>16899</b>.</li><li>Restart OBS, then add this link as a <b>Browser</b> source.</li></ol>\n<label class=\"f\" for=\"km-url\">Your stream link</label><div class=\"lk\"><input id=\"km-url\" type=\"password\" readonly><button class=\"tg\" id=\"km-eye\" type=\"button\">Show</button><button class=\"tg pri\" id=\"km-copy\" type=\"button\">Copy link</button></div>\n<p class=\"note\">Suggested size: <span id=\"km-dim\"></span>.</p>\n<div class=\"warn\"><b>Passwords:</b> viewers can see every key on the overlay as you press it. Hide the source before you type a password or a private message. The plugin also shares your key presses with other programs on this PC, so turn its server off when you aren't using it.</div>\n<p class=\"note\">Not affiliated with OBS or the Input Overlay plugin.</p></section>\n</div><div class=\"mrside\"><div class=\"mrpv\"><div class=\"hd\"><b>Preview</b><div class=\"seg\" id=\"km-bg\"><button type=\"button\" data-v=\"\" aria-pressed=\"true\">In game</button><button type=\"button\" data-v=\"tr\" aria-pressed=\"false\">Transparent</button><button type=\"button\" data-v=\"gs\" aria-pressed=\"false\">Green screen</button></div></div><div class=\"mrstage\" id=\"km-stage\"><div id=\"km-fit\"><div id=\"km-w\"></div></div></div><div class=\"cap\">Try it: press keys on your keyboard, or click and scroll in here.</div></div></div></div>";after.after(pg);
+let D={...KM.DEF,keys:KM.DEF.keys.slice()};try{const o=JSON.parse(localStorage.kmState);if(o&&Array.isArray(o.keys))D={...D,...o,keys:o.keys.filter(c=>KM.KEYS.some(k=>k.c===c))}}catch(e){}
+const W=q('#km-w'),F=q('#km-fit'),ST=q('#km-stage'),L=KM.live(W,()=>({...D,idle:0}));
+const fit=()=>{const k=+D.s,m=Math.min(1,(ST.clientWidth-28)/(W.offsetWidth*k||1),(ST.clientHeight-24)/(W.offsetHeight*k||1));F.style.transform='translate(-50%,-50%) scale('+(k*m).toFixed(3)+')'};
+const pick=q('#km-pick');KM.KEYS.forEach(k=>{const b=document.createElement('button');b.type='button';b.textContent=k.l;b.dataset.k=k.c;b.setAttribute('aria-label',k.c.replace(/([a-z])([A-Z0-9])/g,'$1 $2'));b.style.cssText='left:'+(k.x/18.25*100)+'%;top:'+(k.y*25)+'px;width:calc('+(k.w/18.25*100)+'% - 3px)';b.onclick=()=>{const i=D.keys.indexOf(k.c);i<0?D.keys.push(k.c):D.keys.splice(i,1);D.pre='';up()};pick.append(b)});
+const sg=q('#km-styles');[['card','Card'],['caps','Keycaps'],['outline','Outline'],['minimal','Minimal'],['neon','Neon'],['white','Clean white'],['hud','HUD'],['sticker','Sticker']].forEach(([v,n])=>{const b=document.createElement('button');b.type='button';b.dataset.v=v;b.innerHTML='<span class="tv"><span></span></span><span class="nm">'+n+'</span>';b.onclick=()=>{D.style=v;up()};sg.append(b)});
+const thumbs=()=>sg.querySelectorAll('button').forEach(b=>{const t=b.querySelector('.tv>span');KM.draw(t,{...D,keys:['KeyQ','KeyW','KeyE'],show:'keys',style:b.dataset.v});const w=t.querySelector('[data-c=KeyW]');if(w)w.classList.add('on');b.setAttribute('aria-pressed',D.style===b.dataset.v)});
+const link=()=>new URL('input.html',location.href).href.split('#')[0]+'#'+KM.enc(D);
+function up(){try{localStorage.kmState=JSON.stringify(D)}catch(e){}KM.draw(W,D);L.redraw();thumbs();q('#km-pre').value=D.pre;pick.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',D.keys.includes(b.dataset.k)));q('#km-url').value=link();size()}
+function size(){if(pg.hidden)return;fit();q('#km-dim').textContent='width '+Math.ceil((W.offsetWidth+40)*D.s/10)*10+', height '+Math.ceil((W.offsetHeight+40)*D.s/10)*10}
+q('#km-pre').onchange=e=>{const v=e.target.value;D.pre=v;if(v)D.keys=KM.PRE[v].slice();else pg.querySelector('details').open=true;up()};
+['show','side','an','font','a','k','t'].forEach(k=>{const e=q('#km-'+k);e.value=D[k];e.oninput=()=>{D[k]=e.value;up()}});
+['r','g','s','idle'].forEach(k=>{const e=q('#km-'+k);e.value=D[k];e.oninput=()=>{D[k]=+e.value;up()}});
+['cps','flip'].forEach(k=>{const e=q('#km-'+k);e.checked=D[k];e.onchange=()=>{D[k]=e.checked;up()}});
+up();new MutationObserver(size).observe(pg,{attributes:true,attributeFilter:['hidden']});addEventListener('resize',size);
+/* try it in the page */
+const typing=e=>/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName)&&!/^(range|checkbox|color)$/.test(e.target.type||'');
+addEventListener('keydown',e=>{if(pg.hidden||typing(e))return;if(e.code==='Space'&&e.target===document.body)e.preventDefault();L.set(e.code,true)});addEventListener('keyup',e=>L.set(e.code,false));addEventListener('blur',()=>L.clear());
+const MB={0:'M1',1:'M3',2:'M2',3:'M4',4:'M5'};ST.addEventListener('mousedown',e=>{e.preventDefault();if(document.activeElement&&document.activeElement!==document.body)document.activeElement.blur();L.set(MB[e.button],true)});addEventListener('mouseup',e=>L.set(MB[e.button],false));ST.addEventListener('contextmenu',e=>e.preventDefault());ST.addEventListener('wheel',e=>{e.preventDefault();L.wheel((e.deltaY<0)!==!!D.flip)},{passive:false});
+q('#km-bg').onclick=e=>{const b=e.target.closest('button');if(!b)return;q('#km-bg').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));ST.className='mrstage '+b.dataset.v};
+q('#km-eye').onclick=()=>{const u=q('#km-url'),s=u.type==='password';u.type=s?'text':'password';q('#km-eye').textContent=s?'Hide':'Show'};
+q('#km-copy').onclick=()=>{const u=q('#km-url'),ok=()=>{q('#km-copy').textContent='Copied';setTimeout(()=>q('#km-copy').textContent='Copy link',1200)},no=()=>{u.type='text';u.select()};navigator.clipboard?navigator.clipboard.writeText(u.value).then(ok,no):no()};
+/* card on the Widgets screen: a still sample */
+KM.sample=()=>{const e=document.createElement('div');KM.draw(e,{...KM.DEF});['KeyW','ShiftLeft','M1'].forEach(c=>e.querySelectorAll('[data-c="'+c+'"]').forEach(x=>x.classList.add('on')));return e};
+const router=q('#p-land header [data-go]'),nav=v=>{const go=()=>{const o=router.dataset.go;router.dataset.go=v;router.click();router.dataset.go=o;scrollTo(0,0)};document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches?document.startViewTransition(go):go()};
+const grid=q('#p-widgets .wgrid');if(grid){const c=document.createElement('article');c.className='wcard';c.innerHTML='<div class="wprev"></div><div class="wbody"><h3>Keyboard and mouse</h3><p></p><button class="wgo" type="button">Open the editor</button></div>';const s=KM.sample();s.style.zoom=.62;c.querySelector('.wprev').append(s);c.querySelector('.wgo').onclick=()=>nav('input');grid.append(c)}
+})();</script><script id="mrstill">(()=>{const old=document.getElementById('mrdemo');if(!old||!window.MR||!window.MR_DEMO)return;const n=document.createElement('div');n.className='mrw';n.id='mrdemo-still';MR_DEMO.heroes.forEach(h=>{h.wr=String(h.wr).replace('%','')});n.innerHTML=MR.html(MR_DEMO,0);old.replaceWith(n)})();</script>
 <style id="home2">
-.hv{max-width:1180px;margin:0 auto;padding:72px 24px;border-top:1px solid #ffffff14;box-sizing:border-box}
-.hv h2{font:700 30px/1.15 'Space Grotesk',Inter,sans-serif;letter-spacing:-.015em;margin:0 0 10px;color:#f2f0f1}
-.hv>p{color:#9a979b;margin:0 0 36px;max-width:56ch;font-size:16px;line-height:1.6}
-.hvg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.hvc{display:flex;flex-direction:column;background:#0a0a0c;border:1px solid #ffffff14;border-radius:16px;overflow:hidden}
-.hvc .pv{position:relative;height:190px;overflow:hidden;background:radial-gradient(55% 60% at 72% 18%,#7a6447 0,transparent 70%),radial-gradient(70% 80% at 10% 100%,#1f3a46 0,transparent 70%),linear-gradient(165deg,#3c352e,#1b282f 60%,#11171b)}
-.hvc .pv>*{position:absolute;left:50%;top:50%;transform-origin:center}
-.hvc .pv .card,.hvc .pv .mrw,.hvc .pv .fnw{text-align:left}
-.hvc .bd2{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
-.hvc h3{margin:0!important;font:600 19px 'Space Grotesk',Inter,sans-serif!important;color:#fff!important;text-transform:none!important;letter-spacing:0!important}
-.hvc p{margin:0;color:#9a979b;font-size:14.5px;line-height:1.55}
-.hvc .go2{margin-top:auto;align-self:flex-start;background:#ffb7c5;color:#2b0f18;border:0;border-radius:10px;font:600 14px Inter,sans-serif;padding:11px 18px;cursor:pointer}
-.hvc .go2:hover{background:#ffc8d3}
 .frame .fnslot{position:absolute;right:4%;top:22%;transform-origin:100% 0}
 .frame .fnslot .fnw{text-align:left}
 #p-land .hero .fnslot .fn-bar i{position:static!important;display:block!important;height:100%!important;inset:auto!important;margin:0!important;transform:none!important;animation:none!important;filter:none!important;opacity:1!important;box-shadow:none!important;background:var(--a)!important;border-radius:inherit!important;rotate:none!important;translate:none!important;scale:none!important}
-@media(max-width:900px){.hvg{grid-template-columns:1fr}.hv{padding:56px 24px}}
+
 </style>
 <script id="home2js">(()=>{const q=s=>document.querySelector(s),el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
-const land=q('#p-land');if(!land||q('.hv'))return;
+const land=q('#p-land');if(!land)return;
 const h1=q('#p-land .hl h1'),p=q('#p-land .hl p');
 if(h1)h1.textContent='Show your gear and rank on stream.';
 if(p)p.textContent='Free overlays for the keyboard and mouse you use, your Marvel Rivals stats and your Fortnite rank. Set one up here, then paste one link into OBS, Streamlabs or TikTok LIVE Studio.';
-const go=q('#p-land .ctas .go');if(go)go.textContent='See the widgets';
+const go=q('#p-land .ctas .go');if(go)go.textContent='See all widgets';
 const router=q('#p-land header [data-go]');
 const nav=v=>{const run=()=>{const old=router.dataset.go;router.dataset.go=v;router.click();router.dataset.go=old;scrollTo(0,0)};document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches?document.startViewTransition(run):run()};
-if(go)go.onclick=()=>{q('.hv').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+if(go)go.onclick=()=>nav('widgets');
 /* samples */
 const gearCard=()=>{const c=(q('#wprev1 .card')||q('#card')).cloneNode(true);c.removeAttribute('id');c.removeAttribute('style');c.className='card noside';c.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'));const b=c.querySelector('.big'),s=c.querySelector('.sub');if(b)b.textContent='QK60 HE';if(s)s.textContent='Keyboard';try{if(ICON&&ICON.keyboard)c.querySelector('svg').innerHTML='<g>'+ICON.keyboard+'</g>'}catch(e){}return c};
 const mrw=()=>{const w=el('div','mrw');if(window.MR&&window.MR_DEMO){MR_DEMO.heroes.forEach(h=>{h.wr=String(h.wr).replace('%','')});w.innerHTML=MR.html(MR_DEMO,0)}return w};
 const fnw=()=>{const w=el('div','fnw');if(window.FN)w.innerHTML=FN.html({ranks:[{mode:'Zero Build',tier:'Diamond',div:'II',p:'64'}]},0);return w};
 /* hero frame: add a Fortnite rank to the example stream */
 const fr=q('#p-land .frame');if(fr&&window.FN){const s=el('div','fnslot');s.append(fnw());fr.append(s);fr.setAttribute('aria-label','Example stream with a keyboard overlay in the bottom left and a Fortnite rank overlay on the right');const fit=()=>{s.style.transform='scale('+Math.min(.8,Math.max(.5,fr.clientWidth/820))+')'};fit();addEventListener('resize',fit)}
-/* widgets section */
-const sec=el('section','hv');sec.id='home-widgets';
-sec.innerHTML='<h2>What you can add</h2><p>Three overlays, all free. Each one has its own editor with a live preview and a stream link you copy once.</p>';
-const g=el('div','hvg');
-[['Gear overlay','Shows the keyboard, mouse, headset and other gear you use, switching between them on a timer.',gearCard,'editor'],
- ['Marvel Rivals stats','Shows your competitive rank and stats for the heroes you play, switching between heroes.',mrw,'rivals'],
- ['Fortnite stats','Shows your Fortnite Ranked rank and progress across Battle Royale, Zero Build and Reload.',fnw,'fortnite']].forEach(([t,d,mk,v])=>{
- const c=el('article','hvc'),pv=el('div','pv'),w=mk();pv.append(w);c.append(pv);const b=el('div','bd2');b.innerHTML='<h3></h3><p></p>';b.querySelector('h3').textContent=t;b.querySelector('p').textContent=d;
- const btn=el('button','go2','Open the editor');btn.type='button';btn.onclick=()=>nav(v);b.append(btn);c.append(b);g.append(c);
- const fit=()=>{const k=Math.min(1,(pv.clientWidth-28)/w.offsetWidth,(pv.clientHeight-28)/w.offsetHeight);w.style.transform='translate(-50%,-50%) scale('+k.toFixed(3)+')'};requestAnimationFrame(fit);addEventListener('resize',fit);setTimeout(fit,400)});
-sec.append(g);
-const hero=q('#p-land .hero');hero.after(sec);
 /* how it works: all widgets */
 const steps=q('#how .steps');if(steps)steps.innerHTML='<li><b>Pick a widget</b><span>Choose the gear overlay, Marvel Rivals stats or Fortnite stats.</span></li><li><b>Fill it in</b><span>Type in your gear, rank or stats, then pick colors and how it switches.</span></li><li><b>Add the link</b><span>Copy your link and add it as a browser source. The overlay switches on its own.</span></li>';
 const how=q('#how>p');if(how)how.textContent='Three steps, no account. Your settings live in the link, so there is nothing to save.';
 /* styles section belongs to the gear overlay */
 document.querySelectorAll('#p-land .band h2').forEach(h=>{if(h.textContent==='Eight styles'){h.textContent='Eight styles for your gear overlay';const pp=h.nextElementSibling;if(pp&&pp.tagName==='P')pp.textContent='From a quiet card to a loud sticker. Every one takes your colors.'}});
 })();</script>
+<style id="declutter">
+#p-land .works,#p-land .ctas .ghost,#p-land .frame .xh,#p-land .frame .live+.live,#p-land .frame .fnslot{display:none!important}
+#p-land .frame:before{background:linear-gradient(transparent 55%,#0007)!important}
+#p-land .hero{padding-top:96px!important;padding-bottom:88px!important}
+#p-land .hl p{margin-bottom:28px!important}
+#how>p{display:none}#how h2{margin-bottom:28px!important}
+#p-widgets .wtags{display:none}#p-widgets .lead{margin-bottom:28px}
+main .tophead p{display:none}main .tophead{margin-bottom:24px!important}
+.an-sel{width:100%;height:40px;margin:0 0 4px}
+
+@media(min-width:1000px){main .cols{align-items:stretch!important}main .cols>div:last-child{display:block!important}main .cols>div:last-child .stage.stage{position:sticky!important;top:12px!important}}
+@media(max-width:999px){main .cols .stage.stage{order:-1;position:sticky!important;top:0;z-index:20;margin:0 -16px 8px!important;padding:8px 16px;background:#000;box-shadow:none!important}main .cols .stage .view{height:150px;aspect-ratio:auto}main .cols .stage .cap,main .cols .stage>p{display:none}}
+</style>
+<script id="declutterjs">(()=>{const q=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
+/* home */
+const p=q('#p-land .hl p');if(p)p.textContent='Free overlays for your gear, your key presses and your Marvel Rivals and Fortnite ranks. Paste one link into your streaming app.';
+all('#p-land .band').forEach(b=>{const h=b.querySelector('h2');if(h&&/Eight styles/.test(h.textContent))b.remove()});
+const short={'Gear overlay':'Your keyboard, mouse and headset, one at a time.','Marvel Rivals stats':'Your rank and stats for the heroes you play.','Fortnite stats':'Your Ranked rank and progress in each mode.','Keyboard and mouse':'Lights up the keys and clicks you press. OBS on Windows.'};
+all('.hvc,#p-widgets .wcard').forEach(c=>{const h=c.querySelector('h3'),d=c.querySelector('p');if(h&&d&&short[h.textContent.trim()])d.textContent=short[h.textContent.trim()]});
+const lead=q('#p-widgets .lead');if(lead)lead.textContent='Free overlays you add to your stream as a browser source.';
+const st=all('#how .steps li span'),txt=['Gear, key presses, Marvel Rivals or Fortnite.','Type in your gear or stats and pick a look.','Copy it into your streaming app as a browser source.'];st.forEach((s,i)=>{if(txt[i])s.textContent=txt[i]});
+/* gear editor: animation buttons become dropdowns */
+all('main .tiles.an').forEach(t=>{if(t.previousElementSibling&&t.previousElementSibling.classList.contains('an-sel'))return;const btns=[...t.querySelectorAll('button')];if(!btns.length)return;
+ const sel=document.createElement('select');sel.className='an-sel';const lab=t.previousElementSibling;if(lab&&lab.tagName==='H3'){const id='ansel'+Math.random().toString(36).slice(2,7);sel.id=id;sel.setAttribute('aria-label',lab.textContent)}
+ btns.forEach((b,i)=>{const o=document.createElement('option');o.value=i;o.textContent=b.textContent.trim();sel.append(o)});
+ const sync=()=>{const i=btns.findIndex(b=>b.getAttribute('aria-pressed')==='true');if(i>=0)sel.value=i};sync();
+ sel.onchange=()=>btns[+sel.value].click();new MutationObserver(sync).observe(t,{attributes:true,subtree:true,attributeFilter:['aria-pressed']});
+ t.before(sel);t.style.display='none'});
+/* gear editor: steps on the left, preview alone on the right */
+const cols=q('main .cols');if(cols){const [l,r]=cols.children;if(l&&r)[...r.querySelectorAll(':scope>.pn')].forEach(pn=>l.append(pn))}
+/* Marvel and Fortnite: one short note under the link */
+const n1=q('#p-rivals .note');if(n1)n1.textContent='When your stats change, update them here and copy the new link. Suggested size: 800 × 120.';
+const n2=all('#p-fortnite .note');if(n2[1])n2[1].textContent='When your rank changes, update it here and copy the new link. Suggested size: 500 × 120.';
+})();</script>
+<style id="noizcss">#bar #noiz{display:inline-flex;align-items:center;gap:7px;color:#aaa;text-decoration:none;font:600 15px Inter,sans-serif;border:1px solid #ffffff24;border-radius:10px;padding:8px 16px;box-sizing:border-box}#bar #noiz:hover{color:#fff;border-color:#ffb7c5}
+#bar #noiz,#bar #widgets,#bar #support,#bar #contact{white-space:nowrap}
+@media(max-width:560px){#bar #noiz,#bar #widgets,#bar #support,#bar #contact{padding:7px!important;font-size:12.5px!important;gap:0!important;flex:1 1 auto;justify-content:center;text-align:center;margin:0!important}#bar #noiz svg,#bar #widgets svg,#bar #contact svg,#bar #contact i,#bar #contact img,#bar #support span{display:none!important}#bar :has(>#noiz){display:flex!important;flex-wrap:nowrap!important;gap:6px!important;width:100%}}</style>
+<script id="noizjs">(()=>{const c=document.getElementById('contact');if(!c||document.getElementById('noiz'))return;const a=document.createElement('a');a.id='noiz';a.href='https://noiz.bio/brando';a.target='_blank';a.rel='noopener';a.innerHTML='<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1.2 1.2"/><path d="M14 10a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1.2-1.2"/></svg>My links';c.before(a)})();</script>
 <style id="polish">#p-rivals input[type=range],#p-fortnite input[type=range],main input[type=range]{width:100%;box-sizing:border-box;margin:6px 0 0}</style>
