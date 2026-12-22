@@ -1,7 +1,9 @@
 <!doctype html>
 <html lang="en">
 <meta charset="utf-8">
-<title>glorifybrando</title>
+<title>glorifybrando: gear overlays for your stream</title>
+<meta name="description" content="Free overlay that shows the keyboard, mouse and gear you use on stream. Works in OBS, Streamlabs and TikTok LIVE Studio.">
+<meta name="theme-color" content="#000000">
 <meta name="claude:search" content="GlorifyBrando is a customizer for a stream overlay showing the keyboard, mouse or controller in use. Pick colors, size and device names, preview the card, and copy a local OBS browser source link.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap">
 <style>:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}body{margin:0;background:#141013;color:#eee;font-family:Inter,sans-serif}main{max-width:680px;margin:auto;padding:32px 16px}h1{margin:0 0 4px}
@@ -61,8 +63,8 @@ body.landing{padding:0;background:#040405}body.landing #side-nav,body.landing #m
 .lcard{width:100%;max-width:576px;box-sizing:border-box;background:#0f1015;border:2px solid #ffffff12;border-radius:12px;padding:48px clamp(20px,8vw,94px)}.lcard>.link:first-child{display:block}.lbrand{font-size:36px;font-weight:700;margin:12px 0}.lcard h1{margin:12px 0 0;font-size:30px}
 #p-login .sso{display:block;width:100%;margin:12px 0;padding:13px;color:#fff;border-radius:10px}.link{background:none;border:0;margin:0;padding:4px}.link.a{color:#ffb7c5;font:inherit;padding:0;display:inline}.fine{font-size:14px;color:#ccc}dialog h2{margin-top:0}</style><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"><style>#p-login .sso{position:relative;height:50px;padding:0 12px;border:1px solid #ffffff26;font-size:16px}.sso i,.sso img{position:absolute;left:12px;top:50%;translate:0 -50%;width:22px;font-size:19px}</style><main><h1>glorifybrando</h1>
 <section class="box"><h2>General</h2><b>Profiles <span class="pill" id="count"></span></b><select id="prof" aria-label="Profile"></select><div class="right"><button id="del">Remove</button> <button id="add">Add Profile +</button></div></section>
-<section class="box"><h2>OBS Setup</h2><b>Browser Source URL</b><div class="urlrow"><input id="masked" type="password" readonly aria-label="Browser source URL"><button id="eye" aria-label="Show or hide link">👁</button><button id="clip">Copy to Clipboard ⧉</button></div><button id="open" hidden></button><button id="gs" style="width:100%">Getting Started</button>
-<dialog id="guide" aria-label="Getting started"><div class="dh"><b>Getting started</b><button id="gx" aria-label="Close">✕</button></div><p><b>First</b></p><ol><li>Fill in your gear and pick your look.</li><li>Press <b>Copy to Clipboard</b>.</li></ol><details open><summary><b>OBS Studio</b></summary><ol><li>Under <b>Sources</b>, press <b>+</b> and choose <b>Browser</b>.</li><li>Paste your link into <b>URL</b>.</li><li>Set <span class="size"></span>, then press OK.</li></ol></details><details><summary><b>Streamlabs</b></summary><ol><li>Under <b>Sources</b>, press <b>+</b> and choose <b>Browser Source</b>.</li><li>Paste your link into <b>URL</b>.</li><li>Set <span class="size"></span>, then press Done.</li></ol></details><details><summary><b>TikTok LIVE Studio</b></summary><ol><li>Press <b>Add source</b> and choose <b>Link</b>.</li><li>Paste your link and add the source.</li><li>Drag and resize it on your scene.</li></ol></details></dialog></section><div class="stage"><div class="card" id="card"><svg class="badge" viewBox="0 0 64 64"></svg><div class="main"><div class="big" id="big"></div><div class="sub" id="sub"></div></div><div class="side"><div>KB <b id="kb"></b></div><div>Mouse <b id="ms"></b></div></div></div></div>
+<section class="box"><h2>OBS Setup</h2><b>Browser Source URL</b><div class="urlrow"><input id="masked" type="password" readonly aria-label="Browser source URL"><button id="eye" aria-label="Show or hide link">👁</button><button id="clip">Copy link ⧉</button></div><button id="open" hidden></button><button id="gs" style="width:100%">Getting Started</button>
+<dialog id="guide" aria-label="Getting started"><div class="dh"><b>Getting started</b><button id="gx" aria-label="Close">✕</button></div><p><b>First</b></p><ol><li>Fill in your gear and pick your look.</li><li>Press <b>Copy link</b>.</li></ol><details open><summary><b>OBS Studio</b></summary><ol><li>Under <b>Sources</b>, press <b>+</b> and choose <b>Browser</b>.</li><li>Paste your link into <b>URL</b>.</li><li>Set <span class="size"></span>, then press OK.</li></ol></details><details><summary><b>Streamlabs</b></summary><ol><li>Under <b>Sources</b>, press <b>+</b> and choose <b>Browser Source</b>.</li><li>Paste your link into <b>URL</b>.</li><li>Set <span class="size"></span>, then press Done.</li></ol></details><details><summary><b>TikTok LIVE Studio</b></summary><ol><li>Press <b>Add source</b> and choose <b>Link</b>.</li><li>Paste your link and add the source.</li><li>Drag and resize it on your scene.</li></ol></details></dialog></section><div class="stage"><div class="card" id="card"><svg class="badge" viewBox="0 0 64 64"></svg><div class="main"><div class="big" id="big"></div><div class="sub" id="sub"></div></div><div class="side"><div>KB <b id="kb"></b></div><div>Mouse <b id="ms"></b></div></div></div></div>
 <h2>What you're using</h2><div class="f"><label>Keyboard<input data-t="Keyboard" placeholder="Your keyboard"></label><label>Mouse<input data-t="Mouse" placeholder="Your mouse"></label><label>Mousepad<input data-t="Mousepad" placeholder="Your mousepad"></label><label>Headset<input data-t="Headset" placeholder="Your headset"></label><label>Microphone<input data-t="Microphone" placeholder="Your microphone"></label><label>Monitor<input data-t="Monitor" placeholder="Your monitor"></label><label>Controller<input data-t="Controller" placeholder="Your controller"></label><label>Sens<input data-t="Sens" placeholder="Your sens"></label></div><textarea id="list" hidden></textarea>
 <label>Switch every (seconds)<input type="number" id="every" min="2" value="8"></label><h2>Look</h2><h2>Appearance</h2><h3>Overlay appearance</h3><div class="tiles"><button data-v=""><i class="t"></i>Card</button><button data-v="compact"><i class="t"></i>Compact</button><button data-v="icontext"><i class="t"></i>Icon + text</button><button data-v="minimal"><i class="t"></i>Minimal</button><button data-v="neon"><i class="t"></i>Neon</button><button data-v="white"><i class="t"></i>Clean white</button><button data-v="hud"><i class="t"></i>HUD</button><button data-v="sticker"><i class="t"></i>Sticker</button></div><h3>Icon appearance</h3><div class="tiles"><button data-i=""><i class="t t-d"></i>Badge</button><button data-i="square"><i class="t t-square"></i>Square</button><button data-i="circle"><i class="t t-circle"></i>Circle</button><button data-i="none"><i class="t t-none"></i>None</button></div><h2>Animations</h2><h3>Reveal animation</h3><div class="tiles an"><button data-in="">Original</button><button data-in="fade">Fade</button><button data-in="left">Slide left</button><button data-in="right">Slide right</button><button data-in="top">Slide top</button><button data-in="bottom">Slide bottom</button><button data-in="grow">Grow</button><button data-in="shrink">Shrink</button><button data-in="swingl">Swing left</button><button data-in="swingr">Swing right</button><button data-in="tiltr">Tilt right</button><button data-in="tiltl">Tilt left</button></div><h3>Exit animation</h3><div class="tiles an"><button data-out="">None</button><button data-out="fade">Fade</button><button data-out="left">Slide left</button><button data-out="right">Slide right</button><button data-out="top">Slide top</button><button data-out="bottom">Slide bottom</button><button data-out="grow">Grow</button><button data-out="shrink">Shrink</button><button data-out="swingl">Swing left</button><button data-out="swingr">Swing right</button><button data-out="tiltr">Tilt right</button><button data-out="tiltl">Tilt left</button></div><button id="try">Preview switch</button><h2>Font</h2><select id="font"><option>Inter</option><option>Poppins</option><option>Montserrat</option><option>Oswald</option><option>Rajdhani</option><option>Bebas Neue</option><option>Orbitron</option><option>Russo One</option><option>Bangers</option><option>Press Start 2P</option></select><input type="hidden" id="in"><input type="hidden" id="out"><h2>Icon and effects</h2><label class="sw">Glow<input type="checkbox" id="glowT" checked></label><input type="hidden" id="v"><input type="hidden" id="icon"><input type="hidden" id="glow"><input type="hidden" id="blur"><input type="hidden" id="img">
 <div class="f"><input type="hidden" id="side" value="off"><label>Accent color<input type="color" id="a" value="#e58ca0"></label><label>Card color<input type="color" id="b" value="#2a1519"></label><label>Overlay size<input type="range" id="s" min="0.7" max="2" step="0.1" value="1"></label>
@@ -146,7 +148,7 @@ $('add').onclick=()=>{if(P.list.length>2)return;keepP();P.list.push(snap());load
 $('del').onclick=()=>{if(P.list.length<2)return;P.list.splice(P.cur,1);loadP(0)};
 listP();
 $('eye').onclick=()=>$('masked').type=$('masked').type==='password'?'text':'password';
-$('clip').onclick=()=>{const t=$('url').value,ok=()=>{$('clip').textContent='Copied';setTimeout(()=>$('clip').textContent='Copy to Clipboard ⧉',1200)},manual=()=>{$('masked').type='text';$('masked').select()};navigator.clipboard?navigator.clipboard.writeText(t).then(ok,manual):manual()};
+$('clip').onclick=()=>{const t=$('url').value,ok=()=>{$('clip').textContent='Copied';setTimeout(()=>$('clip').textContent='Copy link ⧉',1200)},manual=()=>{$('masked').type='text';$('masked').select()};navigator.clipboard?navigator.clipboard.writeText(t).then(ok,manual):manual()};
 setInterval(()=>{$('masked').value!==$('url').value&&($('masked').value=$('url').value);keepP()},500);$('gs').onclick=()=>{draw();const [w,h]=$('dim').textContent.match(/\d+/g);document.querySelectorAll('.size').forEach(x=>x.textContent='Width '+w+' and Height '+h);$('guide').showModal()};
 $('gx').onclick=()=>$('guide').close();
 try{if(!localStorage.boNoExit){localStorage.boNoExit=1;$('out').value='';P.list.forEach(x=>x.out='');draw()}}catch(e){}</script><script>
@@ -239,4 +241,166 @@ wrap();new MutationObserver(wrap).observe(looks,{childList:true,subtree:true})})
 .cols .tiles:not(.an):not(.looks){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.cols .tiles:not(.an):not(.looks) button{width:auto}
 .cols input[type=color]{background:#151515;border:1px solid #ffffff1a;border-radius:10px}</style><style>.cols,.cols>div,.pn{min-width:0}@media(max-width:600px){.looks i.t{zoom:1.1}.cols .tiles:not(.an):not(.looks){grid-template-columns:1fr 1fr}.tophead h2{font-size:28px}.cols .urlrow{flex-wrap:wrap}.cols .urlrow input{min-width:0}}</style><style>html{accent-color:#ffb7c5;caret-color:#ffb7c5;-webkit-tap-highlight-color:#ffb7c533}
 .tabs [aria-pressed=true],.cols .tabs [aria-pressed=true],.cols #clip,.cols #add{color:#2b0f18!important}
-:focus-visible{outline:2px solid #ffb7c5;outline-offset:2px}::selection{background:#ffb7c5;color:#2b0f18}</style><style>#p-land,#p-land .hero,body{background-color:#000!important}</style><style>html body,html body.landing{background:#000!important}</style><style>.card.compact{height:42px;padding:0 12px 0 8px;border-radius:9px}.card.compact .badge{width:26px;height:26px;margin-right:8px}.card.compact .big{font-size:15px;line-height:1.1}.card.compact .sub{font-size:10px;line-height:1.2}</style><style>.cols .tiles:not(.an):not(.looks) button{padding:10px 0;min-width:0;justify-items:center;grid-template-columns:minmax(0,1fr);text-align:center}.cols .tiles:not(.an):not(.looks) i.t{width:100%;margin:0}</style><style>.card:not(.icontext):not(.minimal):not(.neon):not(.white):not(.hud):not(.sticker){background:linear-gradient(100deg,color-mix(in srgb,var(--b) 50%,transparent),#0e0a0b66 75%);border:1px solid #ffffff59;box-shadow:none}</style><style>.card:not(.icontext):not(.minimal):not(.neon):not(.white):not(.hud):not(.sticker){height:68px;min-width:0;padding:0 11px 0 8px;border-radius:11px}.card:not(.icontext):not(.minimal):not(.neon):not(.white):not(.hud):not(.sticker) .badge{margin-right:9px}.card:not(.icontext):not(.minimal):not(.neon):not(.white):not(.hud):not(.sticker).compact{height:34px;padding:0 7px 0 5px;border-radius:7px}.card:not(.icontext):not(.minimal):not(.neon):not(.white):not(.hud):not(.sticker).compact .badge{margin-right:6px}</style><style>.card:not(.icontext):not(.minimal):not(.neon):not(.white):not(.hud):not(.sticker) .main{padding-right:0}</style><style>.card:not(.icontext):not(.minimal):not(.neon):not(.white):not(.hud):not(.sticker){background:color-mix(in srgb,var(--b) 32%,transparent)}</style>
+:focus-visible{outline:2px solid #ffb7c5;outline-offset:2px}::selection{background:#ffb7c5;color:#2b0f18}</style><style>#p-land,#p-land .hero,body{background-color:#000!important}</style><style>html body,html body.landing{background:#000!important}</style><style>.card.compact{height:42px;padding:0 12px 0 8px;border-radius:9px}.card.compact .badge{width:26px;height:26px;margin-right:8px}.card.compact .big{font-size:15px;line-height:1.1}.card.compact .sub{font-size:10px;line-height:1.2}</style><style>.cols .tiles:not(.an):not(.looks) button{padding:10px 0;min-width:0;justify-items:center;grid-template-columns:minmax(0,1fr);text-align:center}.cols .tiles:not(.an):not(.looks) i.t{width:100%;margin:0}</style><style>.card:not(.icontext):not(.minimal):not(.neon):not(.white):not(.hud):not(.sticker){background:linear-gradient(100deg,color-mix(in srgb,var(--b) 50%,transparent),#0e0a0b66 75%);border:1px solid #ffffff59;box-shadow:none}</style><style>.card:not(.icontext):not(.minimal):not(.neon):not(.white):not(.hud):not(.sticker){height:68px;min-width:0;padding:0 11px 0 8px;border-radius:11px}.card:not(.icontext):not(.minimal):not(.neon):not(.white):not(.hud):not(.sticker) .badge{margin-right:9px}.card:not(.icontext):not(.minimal):not(.neon):not(.white):not(.hud):not(.sticker).compact{height:34px;padding:0 7px 0 5px;border-radius:7px}.card:not(.icontext):not(.minimal):not(.neon):not(.white):not(.hud):not(.sticker).compact .badge{margin-right:6px}</style><style>.card:not(.icontext):not(.minimal):not(.neon):not(.white):not(.hud):not(.sticker) .main{padding-right:0}</style><style>.card:not(.icontext):not(.minimal):not(.neon):not(.white):not(.hud):not(.sticker){background:color-mix(in srgb,var(--b) 32%,transparent)}</style><style id="pro">
+/* front page */
+#p-land .hero{font-family:Inter,system-ui,sans-serif;justify-content:center;padding:56px 20px 40px;box-sizing:border-box;background:radial-gradient(60% 45% at 50% 0,#ffb7c51f,transparent 70%),#000!important}
+#p-land .hero>i{display:none}
+#p-land .hero h1{font:700 clamp(36px,5.4vw,60px)/1.12 'Space Grotesk',Inter,system-ui,sans-serif;letter-spacing:-1px;max-width:760px;margin:0 auto 18px}
+#p-land .hero em{font:inherit;background:none;-webkit-text-fill-color:#ffb7c5;color:#ffb7c5;padding:0}
+#p-land .hero p{font:400 17px/1.6 Inter,system-ui,sans-serif;color:#a1a1a8;max-width:520px;margin:0 auto 28px}
+#p-land .hero button{background:#ffb7c5;color:#2b0f18;border:0;border-radius:10px;font:600 15px Inter,system-ui,sans-serif;padding:13px 28px;box-shadow:none}
+#p-land .hero button:hover{background:#ffc8d3}
+.demo{margin:44px auto 0;width:min(620px,100%);height:190px;display:grid;place-items:center;border-radius:14px;border:1px solid #ffffff17;background:radial-gradient(at 75% 0,#6b5b45,transparent 65%),linear-gradient(160deg,#4a4038,#263c47 60%,#1c2226)}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;width:min(900px,100%);margin:28px auto 0;text-align:left}
+.feats div{padding:18px;border:1px solid #ffffff14;border-radius:12px;background:#09090a}.feats b{display:block;font-size:14px;margin-bottom:6px;color:#fff}.feats span{font-size:13px;line-height:1.5;color:#909097}
+@media(max-width:700px){.feats{grid-template-columns:1fr}}
+/* editor */
+.pn{border-color:#ffffff14;background:#09090a}
+.pn>.pt{margin:-4px -20px 18px;padding:0 20px 14px;border-bottom:1px solid #ffffff10;font-size:16px}
+.pt i{width:24px;height:24px;font-size:12px;border-radius:6px}
+.pn>h2{font-size:13px;font-weight:600;margin:20px 0 8px}
+.cols button{font-weight:500;cursor:pointer;transition:border-color .15s,background-color .15s}
+.cols button:hover{border-color:#ffffff40}
+.pn .box>b{display:block;font-size:13px}
+.pn .box:has(#prof){display:grid;grid-template-columns:1fr auto;gap:8px;margin-bottom:18px}
+.pn .box:has(#prof)>b{grid-column:1/-1}.pn .box:has(#prof) select{margin:0}.pn .box:has(#prof) .right{margin:0}
+.cols .tiles.an{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.cols .tiles.an button{font-size:12px;padding:8px 4px;border-radius:8px;height:auto}
+.cols #try,.cols #font{width:100%;margin-top:10px}
+.cols #add,.cols #clip{font-weight:600}
+.cols .tiles [aria-pressed=true]{box-shadow:0 0 0 1px #ffb7c5!important}
+.foot{display:flex;justify-content:space-between;gap:12px;max-width:1120px;margin:16px auto 0;padding:20px 0;border-top:1px solid #ffffff12;font-size:13px;color:#77777e}.foot a{color:#aaa;text-decoration:none}
+</style>
+<script>
+(()=>{const h=document.querySelector('#p-land .hero'),h1=h.querySelector('h1');
+h1.innerHTML='Show off your setup, <em>live</em> on stream';
+h.querySelector('p').textContent='Clean gear overlays for your keyboard, mouse and more. Fill in what you use, pick a style and paste one link into your stream.';
+const demo=document.createElement('div');demo.className='demo';
+const c=document.getElementById('card').cloneNode(true);c.removeAttribute('id');c.removeAttribute('style');c.className='card noside';
+c.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'));
+const big=c.querySelector('.big'),sub=c.querySelector('.sub');if(big)big.textContent='QK60 HE';if(sub)sub.textContent='Keyboard';demo.append(c);
+const f=document.createElement('div');f.className='feats';
+f.innerHTML=[['No sign-up','Open the editor and start building right away.'],['One link','Works as a browser source in OBS, Streamlabs and TikTok LIVE Studio.'],['Make it yours','Eight styles, custom colors, fonts and animations.']].map(([a,b])=>'<div><b>'+a+'</b><span>'+b+'</span></div>').join('');
+h.append(demo,f);
+const ft=document.createElement('footer');ft.className='foot';ft.innerHTML='<span>glorifybrando</span><a href="https://discord.gg/bYCGs7tzvV" target="_blank" rel="noopener">Discord</a>';
+document.querySelector('main').append(ft)})();
+</script><style>.demo .card{text-align:left}</style><style>#support{display:inline-flex;align-items:center;gap:7px;background:#ffb7c5;color:#2b0f18;border:1px solid #ffb7c5;border-radius:10px;padding:8px 16px;font-weight:700;text-decoration:none}#support:hover{background:#ffc8d3}@media(max-width:420px){#bar{padding-left:12px!important;padding-right:12px!important}#support,#contact{padding:7px 10px!important}}</style>
+<script>
+(()=>{const c=document.getElementById('contact'),a=document.createElement('a');a.id='support';a.href='https://ko-fi.com/glorifybrando';a.target='_blank';a.rel='noopener';a.innerHTML='<span aria-hidden="true">\u2665</span>Support';c.before(a)})();
+</script><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"><style id="studio">
+:root{--ink:#000;--panel:#0a0a0c;--raise:#131316;--line:#ffffff14;--line2:#ffffff24;--text:#f2f0f1;--muted:#9a979b;--sakura:#ffb7c5;--sakura-ink:#2b0f18}
+body{color:var(--text);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+:focus-visible{outline:2px solid var(--sakura)!important;outline-offset:2px}
+/* ---------- front page ---------- */
+#p-land .hero{display:grid!important;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:center;text-align:left!important;max-width:1180px;margin:0 auto;min-height:0!important;padding:88px 24px 72px!important;background:none!important;overflow:visible}
+#p-land .hero>i,#p-land .demo,#p-land .feats{display:none!important}
+#p-land .hl h1{font:700 clamp(40px,5vw,62px)/1.04 'Space Grotesk',Inter,sans-serif!important;letter-spacing:-.025em!important;margin:0 0 20px!important;max-width:none;text-wrap:balance}
+#p-land .hl h1 em{color:inherit!important;-webkit-text-fill-color:currentColor!important;font:inherit!important;background:none!important}
+#p-land .hl p{font:400 17px/1.6 Inter,sans-serif!important;color:var(--muted)!important;max-width:44ch;margin:0 0 32px!important}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+#p-land .ctas button{margin:0!important;font:600 15px Inter,sans-serif!important;border-radius:10px!important;padding:13px 22px!important;cursor:pointer}
+#p-land .ctas .go{background:var(--sakura)!important;color:var(--sakura-ink)!important;border:1px solid var(--sakura)!important}
+#p-land .ctas .go:hover{background:#ffc8d3!important}
+#p-land .ctas .ghost{background:none!important;color:var(--text)!important;border:1px solid var(--line2)!important}
+#p-land .ctas .ghost:hover{border-color:#ffffff55!important}
+.works{display:flex;gap:18px;margin-top:28px;font-size:13px;color:var(--muted)}
+.frame{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line2);background:radial-gradient(55% 60% at 72% 18%,#7a6447 0,transparent 70%),radial-gradient(70% 80% at 10% 100%,#1f3a46 0,transparent 70%),linear-gradient(165deg,#3c352e,#1b282f 60%,#11171b)}
+.frame:before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,#0007),repeating-linear-gradient(90deg,#ffffff05 0 1px,transparent 1px 64px)}
+.frame .live{position:absolute;top:14px;left:14px;display:flex;align-items:center;gap:6px;padding:4px 8px;border-radius:6px;background:#e5484d;color:#fff;font:700 11px Inter,sans-serif;letter-spacing:.02em}
+.frame .live+.live{left:auto;right:14px;background:#0009;font-weight:600}
+.frame .xh{position:absolute;left:50%;top:50%;width:18px;height:18px;margin:-9px;background:linear-gradient(#fffc,#fffc) center/2px 100% no-repeat,linear-gradient(#fffc,#fffc) center/100% 2px no-repeat;opacity:.55}
+.frame .slot{position:absolute;left:4%;bottom:6%;transform-origin:0 100%}
+.frame .slot .card{text-align:left}
+.band{max-width:1180px;margin:0 auto;padding:72px 24px;border-top:1px solid var(--line)}
+.band h2{font:700 30px/1.15 'Space Grotesk',Inter,sans-serif;letter-spacing:-.015em;margin:0 0 10px;color:var(--text)}
+.band>p{color:var(--muted);margin:0 0 36px;max-width:56ch;font-size:16px;line-height:1.6}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;counter-reset:s;margin:0;padding:0;list-style:none}
+.steps li{counter-increment:s;border-top:2px solid var(--line2);padding-top:18px}
+.steps li:first-child{border-color:var(--sakura)}
+.steps li:before{content:counter(s);display:block;font:700 15px 'Space Grotesk',sans-serif;color:var(--sakura);margin-bottom:12px}
+.steps b{display:block;font-size:17px;font-weight:600;margin-bottom:6px;color:var(--text)}
+.steps span{color:var(--muted);font-size:15px;line-height:1.55}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.gallery figure{margin:0;background:var(--panel);display:grid;grid-template-rows:120px auto}
+.gallery .st{display:grid;place-items:center;overflow:hidden;background:linear-gradient(165deg,#2b2621,#151c20)}
+.gallery .st .card{zoom:.62;text-align:left}
+.gallery figcaption{padding:12px 16px;font-size:14px;color:var(--text);border-top:1px solid var(--line)}
+.lfoot{max-width:1180px;margin:0 auto;padding:28px 24px 40px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;color:var(--muted);font-size:14px}
+.lfoot nav{display:flex;gap:20px}.lfoot a,.foot a{color:var(--muted);text-decoration:none}.lfoot a:hover,.foot a:hover{color:var(--text)}
+@media(max-width:900px){#p-land .hero{grid-template-columns:1fr;gap:40px;padding-top:56px!important}.steps{grid-template-columns:1fr;gap:28px}.gallery{grid-template-columns:repeat(2,1fr)}}
+/* ---------- editor ---------- */
+main .tophead{margin-bottom:32px}
+main .tophead h2{font:700 34px/1.1 'Space Grotesk',Inter,sans-serif!important;letter-spacing:-.02em;margin:0 0 10px!important}
+main .tophead p{margin:0!important;color:var(--muted)!important;font-size:15px!important;max-width:62ch}
+.pn{background:var(--panel)!important;border:1px solid var(--line)!important;border-radius:14px!important;padding:20px 22px 22px!important}
+.pn>.pt{margin:-2px -22px 0!important;padding:0 22px 4px!important;border:0!important;font:600 17px 'Space Grotesk',Inter,sans-serif!important}
+.pt i{width:24px!important;height:24px!important;border-radius:50%!important;border:0!important;background:var(--sakura)!important;color:var(--sakura-ink)!important;font:700 12px Inter,sans-serif!important}
+.pn>.ph{margin:0 0 18px 36px;color:var(--muted);font-size:13.5px;line-height:1.5;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.pn h3,.pn .box>b,.pn label,.pn .dev{font-family:Inter,sans-serif}
+.pn h3{text-transform:none!important;letter-spacing:0!important;font:600 13px Inter,sans-serif!important;color:#dedbdd!important;margin:20px 0 10px!important}
+.pn h3:first-of-type{margin-top:4px!important}
+.pn>h2{font:600 15px 'Space Grotesk',Inter,sans-serif!important;color:var(--text)!important;margin:26px -22px 14px!important;padding:20px 22px 0;border-top:1px solid var(--line)}
+.pn>h2.first{border:0;padding-top:0;margin-top:0!important}
+.pn label{color:#cfccce}
+.pn .pill,#count{background:#ffb7c522!important;color:var(--sakura)!important;font-weight:600}
+.cols input:not([type=range]):not([type=color]):not([type=checkbox]),.cols select{height:40px;padding:0 12px!important;font-size:14px!important;background:var(--raise)!important;border-color:var(--line)!important}
+.cols input::placeholder{color:#6d6a6e}
+.cols input:not([type=range]):not([type=color]):not([type=checkbox]):focus,.cols select:focus{border-color:#ffb7c599!important;outline:0}
+.cols button{background:var(--raise);border-color:var(--line)}
+.cols .tiles [aria-pressed=true]{border-color:var(--sakura)!important;box-shadow:0 0 0 1px var(--sakura)!important;background:#ffb7c50d!important}
+.cols .tiles.an button[aria-pressed=true]{color:var(--sakura)}
+.cols #try{height:40px;font-size:14px!important;font-weight:600}
+.cols input[type=color]{-webkit-appearance:none;appearance:none;width:100%;height:40px;padding:5px;border:1px solid var(--line)!important;border-radius:10px;background:var(--raise)!important;cursor:pointer}
+.cols input[type=color]::-webkit-color-swatch-wrapper{padding:0}.cols input[type=color]::-webkit-color-swatch{border:0;border-radius:6px}.cols input[type=color]::-moz-color-swatch{border:0;border-radius:6px}
+.cols input[type=range]{width:100%;accent-color:var(--sakura)}
+.pn .sw{padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--raise)}
+.stage .head b{font:600 17px 'Space Grotesk',Inter,sans-serif!important}
+.stage .cap{color:var(--muted)!important;font-size:13px!important}
+.foot{max-width:1120px!important;color:var(--muted)!important}
+</style><script>
+(()=>{const $=(q,r=document)=>r.querySelector(q),$$=(q,r=document)=>[...r.querySelectorAll(q)];
+const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
+const sample=(cls,name,kind)=>{const c=$('#card').cloneNode(true);c.removeAttribute('id');c.removeAttribute('style');c.className='card '+cls+' noside';$$('[id]',c).forEach(e=>e.removeAttribute('id'));c.querySelectorAll('.aura').forEach(e=>e.remove());const b=$('.big',c),s=$('.sub',c);if(b)b.textContent=name;if(s)s.textContent=kind;return c};
+/* front page */
+const land=$('#p-land'),hero=$('.hero',land),go=$('button',hero),h1=$('h1',hero),p=$('p',hero);
+h1.textContent='Show your gear on stream.';
+p.textContent='A small overlay that cycles through the keyboard, mouse and headset you use. Set it up here, then paste one link into OBS, Streamlabs or TikTok LIVE Studio.';
+go.textContent='Open the editor';go.className='go';
+const how=el('button','ghost','How it works');how.onclick=()=>$('#how').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+const hl=el('div','hl'),ctas=el('div','ctas');ctas.append(go,how);hl.append(h1,p,ctas,el('div','works','<span>OBS</span><span>Streamlabs</span><span>TikTok LIVE Studio</span>'));
+const fr=el('div','frame','<span class="live">LIVE</span><span class="live">1.2K watching</span><span class="xh"></span>'),slot=el('div','slot');slot.append(sample('','QK60 HE','Keyboard'));fr.append(slot);
+fr.setAttribute('role','img');fr.setAttribute('aria-label','Example stream with a keyboard overlay in the bottom left corner');
+hero.prepend(hl,fr);
+const fit=()=>{const w=fr.clientWidth;slot.style.transform='scale('+Math.min(1,Math.max(.6,w/620))+')'};fit();addEventListener('resize',fit);
+const steps=el('section','band');steps.id='how';
+steps.innerHTML='<h2>How it works</h2><p>Three steps, no account. Your settings live in the link, so there is nothing to save.</p><ol class="steps"><li><b>List your gear</b><span>Type in your keyboard, mouse, headset and anything else you want viewers to see.</span></li><li><b>Pick a style</b><span>Choose one of eight looks, then set colors, font and how it switches.</span></li><li><b>Add the link</b><span>Copy your link and add it as a browser source. The overlay rotates on its own.</span></li></ol>';
+const gal=el('section','band');gal.innerHTML='<h2>Eight styles</h2><p>From a quiet card to a loud sticker. Every one takes your colors.</p>';
+const g=el('div','gallery');[['','Card'],['compact','Compact'],['icontext','Icon and text'],['minimal','Minimal'],['neon','Neon'],['white','Clean white'],['hud','HUD'],['sticker','Sticker']].forEach(([c,n])=>{const f=el('figure'),s=el('div','st');s.append(sample(c,'QK60 HE','Keyboard'));f.append(s,el('figcaption','',n));g.append(f)});gal.append(g);
+const ft=el('footer','lfoot','<span>glorifybrando</span><nav><a href="https://ko-fi.com/glorifybrando" target="_blank" rel="noopener">Support on Ko-fi</a><a href="https://discord.gg/bYCGs7tzvV" target="_blank" rel="noopener">Discord</a></nav>');
+land.append(steps,gal,ft);
+/* editor */
+const th=$('main .tophead');if(th)th.innerHTML='<h2>Overlay editor</h2><p>Work through the four steps. The preview and your stream link update as you go.</p>';
+const hint={1:'Fill in what you use. Empty boxes are skipped.',2:'The look of the overlay and its icon.',3:'How it switches, the font and the colors.',4:'Add this link as a browser source in your streaming app.'};
+$$('.pn').forEach(pn=>{const n=$('.pt i',pn)?.textContent;if(hint[n]&&!$('.ph',pn))$('.pt',pn).after(el('p','ph',hint[n]))});
+const ren={'Overlay appearance':'Style','Icon appearance':'Icon shape','Reveal animation':'When it appears','Exit animation':'When it leaves','Animations':'Motion','Font':'Text','Icon and effects':'Colors and effects'};
+$$('.pn h2,.pn h3').forEach(h=>{const t=h.textContent.trim();if(ren[t])h.textContent=ren[t]});
+$$('.pn').forEach(pn=>{const f=$(':scope>h2',pn);if(f)f.classList.add('first')});
+const t=$('#try');if(t)t.textContent='Play a switch in the preview';
+const gs=$('#gs');if(gs)gs.textContent='Setup guide';
+})();
+</script><style>
+#p-land{font-family:Inter,system-ui,sans-serif!important}
+.band,.lfoot{box-sizing:border-box}
+@media(max-width:600px){.gallery .st .card{zoom:.44}.gallery figure{grid-template-rows:96px auto}.band{padding:56px 24px}}
+.cols #add,.cols #clip,.cols #gs,.cols #eye{font:600 14px Inter,sans-serif!important;height:40px;padding:0 14px!important;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.pn .box>b{font:600 13px Inter,sans-serif!important;color:#dedbdd;margin-bottom:8px}
+.pn .sw{display:flex!important;align-items:center;justify-content:space-between}
+.dev{font-size:13px;color:#cfccce}
+</style><script>
+(()=>{const q=s=>document.querySelector(s);
+document.querySelectorAll('.gallery figcaption').forEach(f=>{if(f.textContent==='Icon and text')f.textContent='Icon + text'});
+document.querySelectorAll('.pn .box>b').forEach(b=>{if(/Browser Source URL/i.test(b.textContent))b.textContent='Your stream link'});
+const c=q('#clip');if(c)c.childNodes.forEach(n=>{if(n.nodeType==3&&/Copy to Clipboard/.test(n.textContent))n.textContent=n.textContent.replace('Copy to Clipboard','Copy link')});
+const a=q('#add');if(a&&/Add Profile/.test(a.textContent))a.textContent='Add profile';
+const f=q('main .foot');if(f&&!f.querySelector('nav')){const n=document.createElement('nav');n.style.cssText='display:flex;gap:20px';n.innerHTML='<a href="https://ko-fi.com/glorifybrando" target="_blank" rel="noopener">Support on Ko-fi</a><a href="https://discord.gg/bYCGs7tzvV" target="_blank" rel="noopener">Discord</a>';f.querySelector('a')?.remove();f.append(n)}})();
+</script>
